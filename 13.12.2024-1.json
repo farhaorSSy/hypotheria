@@ -1,0 +1,25 @@
+{
+    "name": "Valerie Avery",
+    "age": 63,
+    "address": {
+        "street": "David Hill",
+        "city": "Tyronefort",
+        "state": "Iowa",
+        "zip": "03976"
+    },
+    "contact": {
+        "phone": "793-228-2352",
+        "servicePhone": "800832585"
+    },
+    "birthday": "1962-25-10",
+    "ip": "190.87.12.253",
+    "foo": "bar",
+    "profile": {
+        "about": "Course Democrat everything question bar health. Already kind senior ground southern.",
+        "bio": "Indicate business up fund marriage almost record. Pull thousand Mrs seem according late soon.\nCup throw summer no development sound general."
+    },
+    "currency": [
+        "BZD",
+        "Belize dollar"
+    ]
+}
