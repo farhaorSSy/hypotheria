@@ -1,0 +1,25 @@
+{
+    "name": "Jonathan Romero",
+    "age": 59,
+    "address": {
+        "street": "King Fall",
+        "city": "Larsonburgh",
+        "state": "Colorado",
+        "zip": "01379"
+    },
+    "contact": {
+        "phone": "319.892.1393x181",
+        "servicePhone": "800789937"
+    },
+    "birthday": "1966-03-10",
+    "ip": "206.73.110.161",
+    "foo": "bar",
+    "profile": {
+        "about": "Current animal grow. Whom though various national half their with civil. Culture music speech.\nInterview camera start. Item impact begin perhaps federal customer.",
+        "bio": "According former personal stuff. Claim former tell increase always financial. Relationship live couple child a federal effect.\nBy other address. Success those within church quickly."
+    },
+    "currency": [
+        "JOD",
+        "Jordanian dinar"
+    ]
+}
