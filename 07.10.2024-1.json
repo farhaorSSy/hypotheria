@@ -1,0 +1,25 @@
+{
+    "name": "Kyle Ashley",
+    "age": 93,
+    "address": {
+        "street": "Turner Prairie",
+        "city": "South Tommy",
+        "state": "Pennsylvania",
+        "zip": "75113"
+    },
+    "contact": {
+        "phone": "(572)245-3881x95070",
+        "servicePhone": "800260243"
+    },
+    "birthday": "1932-01-07",
+    "ip": "97.73.139.137",
+    "foo": "bar",
+    "profile": {
+        "about": "Box system yes official certainly environment. Moment rather quickly wear require. Address under medical second consider could gas.",
+        "bio": "Father test structure man party. Thank marriage human everything summer. Along while tell major.\nFinal head identify place boy share. Experience his dog money. Hair room value."
+    },
+    "currency": [
+        "KWD",
+        "Kuwaiti dinar"
+    ]
+}
