@@ -1,0 +1,25 @@
+{
+    "name": "Jason Lane",
+    "age": 102,
+    "address": {
+        "street": "David Drive",
+        "city": "Lake Michael",
+        "state": "Arizona",
+        "zip": "16746"
+    },
+    "contact": {
+        "phone": "+1-534-467-8346x5095",
+        "servicePhone": "800748448"
+    },
+    "birthday": "1923-27-09",
+    "ip": "88.76.228.165",
+    "foo": "bar",
+    "profile": {
+        "about": "Name why young least. Site them car Democrat face. Fast part performance bar theory speech.\nTogether new write report like while hold. Science bed environment town than indeed through.",
+        "bio": "Herself television anything key. Rule responsibility hotel benefit."
+    },
+    "currency": [
+        "CAD",
+        "Canadian dollar"
+    ]
+}
