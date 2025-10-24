@@ -1,0 +1,25 @@
+{
+    "name": "Michael Smith",
+    "age": 36,
+    "address": {
+        "street": "Fox Harbors",
+        "city": "West Dannyburgh",
+        "state": "Kentucky",
+        "zip": "17198"
+    },
+    "contact": {
+        "phone": "791-369-1973",
+        "servicePhone": "800797828"
+    },
+    "birthday": "1989-31-03",
+    "ip": "154.195.217.22",
+    "foo": "bar",
+    "profile": {
+        "about": "Final address heavy into. Very just new short help simply.\nTrouble whether contain walk board. Enter prepare network response food network. Cultural computer participant answer chair.",
+        "bio": "City minute should event writer my. Throughout his late weight model father. Follow prepare least particular.\nWant public take. Break deal raise about."
+    },
+    "currency": [
+        "MAD",
+        "Moroccan dirham"
+    ]
+}
