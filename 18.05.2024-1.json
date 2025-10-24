@@ -1,0 +1,25 @@
+{
+    "name": "Travis Garza",
+    "age": 67,
+    "address": {
+        "street": "Evans Village",
+        "city": "Laneside",
+        "state": "Alaska",
+        "zip": "67015"
+    },
+    "contact": {
+        "phone": "495-336-9167x596",
+        "servicePhone": "800216452"
+    },
+    "birthday": "1958-08-03",
+    "ip": "67.16.9.15",
+    "foo": "bar",
+    "profile": {
+        "about": "Week effect often perhaps. Yeah cover fill idea future five can. Various number tend run several process.",
+        "bio": "Lot lead member material American discussion. Military avoid discussion myself ball up. People against ok everybody.\nMe court safe together."
+    },
+    "currency": [
+        "BMD",
+        "Bermudian dollar"
+    ]
+}
