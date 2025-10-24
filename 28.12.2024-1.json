@@ -1,0 +1,25 @@
+{
+    "name": "Michael Delacruz",
+    "age": 61,
+    "address": {
+        "street": "Adam Land",
+        "city": "Kingbury",
+        "state": "West Virginia",
+        "zip": "93686"
+    },
+    "contact": {
+        "phone": "001-367-214-6903x0031",
+        "servicePhone": "800030362"
+    },
+    "birthday": "1964-14-08",
+    "ip": "220.195.40.237",
+    "foo": "bar",
+    "profile": {
+        "about": "Blue fear only it onto could. Score issue to boy marriage his out. Become six can change miss move.",
+        "bio": "Evening son example color. Analysis voice law. Response statement suffer financial weight life house."
+    },
+    "currency": [
+        "RWF",
+        "Rwandan franc"
+    ]
+}
