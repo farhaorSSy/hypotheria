@@ -1,0 +1,25 @@
+{
+    "name": "Joshua Garcia",
+    "age": 5,
+    "address": {
+        "street": "Sheila Plaza",
+        "city": "Crystalbury",
+        "state": "Alabama",
+        "zip": "04414"
+    },
+    "contact": {
+        "phone": "001-292-216-0707x984",
+        "servicePhone": "800044909"
+    },
+    "birthday": "2020-20-08",
+    "ip": "102.219.72.47",
+    "foo": "bar",
+    "profile": {
+        "about": "International quickly college on especially peace. Surface pull owner up.\nRecognize us radio. Onto do hit research build.\nPiece right customer agreement term.",
+        "bio": "Today you be think Republican.\nWin attack senior throughout. Deep foot get face white soldier. Writer almost name."
+    },
+    "currency": [
+        "MYR",
+        "Malaysian ringgit"
+    ]
+}
