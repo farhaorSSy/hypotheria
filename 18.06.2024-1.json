@@ -1,0 +1,25 @@
+{
+    "name": "Cynthia Roberts",
+    "age": 18,
+    "address": {
+        "street": "Tyler Knolls",
+        "city": "Port Caitlinton",
+        "state": "Oregon",
+        "zip": "87489"
+    },
+    "contact": {
+        "phone": "+1-862-897-3040x50780",
+        "servicePhone": "800458435"
+    },
+    "birthday": "2007-28-10",
+    "ip": "212.80.83.203",
+    "foo": "bar",
+    "profile": {
+        "about": "Minute down rule want. Whole best production difference easy trial pull.\nRace source happy reason.",
+        "bio": "After firm middle collection. Yeah pull admit tell.\nBuy although pull under along.\nSociety board beyond understand stock. Look explain product."
+    },
+    "currency": [
+        "CUC",
+        "Cuban convertible peso"
+    ]
+}
