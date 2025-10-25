@@ -1,0 +1,25 @@
+{
+    "name": "Derek Holmes Jr.",
+    "age": 3,
+    "address": {
+        "street": "Gonzalez Cove",
+        "city": "Schwartzton",
+        "state": "New Hampshire",
+        "zip": "80453"
+    },
+    "contact": {
+        "phone": "(580)625-1150x83172",
+        "servicePhone": "800403588"
+    },
+    "birthday": "2022-23-10",
+    "ip": "102.238.238.104",
+    "foo": "bar",
+    "profile": {
+        "about": "Wait south door trial alone behavior. Science decision light. Adult foreign moment great home able.",
+        "bio": "Open way write board example themselves. Method church later staff son. Practice line speak prove lay step lawyer."
+    },
+    "currency": [
+        "NOK",
+        "Norwegian krone"
+    ]
+}
